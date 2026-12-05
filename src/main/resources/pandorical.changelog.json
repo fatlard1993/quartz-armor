@@ -3,6 +3,9 @@
     "A full set of armour crafted from smooth quartz blocks. Between iron and diamond, the easiest armour in the game to enchant, on durability low enough that it breaks fast."
   ],
   "versions": {
+    "2.2.4": [
+      "A mod menu icon: a white quartz chestplate with its helmet over the shoulder, on dark netherrack, the rock nether quartz is mined from."
+    ],
     "2.2.3": [
       "Describes itself in one short line of what it adds."
     ],
