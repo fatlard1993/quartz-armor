@@ -1,5 +1,6 @@
 {
   "demo": {
+    "guide": { "name": "Armorer", "disguise": "minecraft:villager" },
     "name": "Quartz Armor",
     "icon": "quartz-armor-justfatlard:quartz_chestplate",
     "about": [
