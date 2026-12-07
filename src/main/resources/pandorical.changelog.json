@@ -3,6 +3,9 @@
     "A full set of armour crafted from smooth quartz blocks. Between iron and diamond, the easiest armour in the game to enchant, on durability low enough that it breaks fast."
   ],
   "versions": {
+    "2.2.6": [
+      "The demo's guide is Armorer as a villager, where npcd is installed."
+    ],
     "2.2.5": [
       "Builds against Fabric API 0.168.0 and Loader 0.20.1, the suite's pin."
     ],
