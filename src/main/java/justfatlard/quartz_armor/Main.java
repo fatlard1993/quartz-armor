@@ -11,8 +11,9 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.tags.TagKey;
-import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.equipment.ArmorMaterial;
 import net.minecraft.world.item.equipment.ArmorType;
 import net.minecraft.world.item.equipment.EquipmentAssets;
@@ -54,10 +55,6 @@ public class Main implements ModInitializer {
 		return ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(MOD_ID, name));
 	}
 
-	private static final ResourceKey<CreativeModeTab> COMBAT_TAB = ResourceKey.create(
-		Registries.CREATIVE_MODE_TAB, Identifier.fromNamespaceAndPath("minecraft", "combat")
-	);
-
 	public static final Item QUARTZ_HELMET = new QuartzArmorItem(
 		new Item.Properties()
 			.setId(keyOf("quartz_helmet"))
@@ -98,12 +95,9 @@ public class Main implements ModInitializer {
 		Registry.register(BuiltInRegistries.ITEM, keyOf("quartz_leggings"), QUARTZ_LEGGINGS);
 		Registry.register(BuiltInRegistries.ITEM, keyOf("quartz_boots"), QUARTZ_BOOTS);
 
-		CreativeModeTabEvents.modifyOutputEvent(COMBAT_TAB).register(entries -> {
-			entries.accept(QUARTZ_HELMET);
-			entries.accept(QUARTZ_CHESTPLATE);
-			entries.accept(QUARTZ_LEGGINGS);
-			entries.accept(QUARTZ_BOOTS);
-		});
+		// Between iron and diamond, so straight after the iron set
+		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.COMBAT).register(output ->
+			output.insertAfter(Items.IRON_BOOTS, QUARTZ_HELMET, QUARTZ_CHESTPLATE, QUARTZ_LEGGINGS, QUARTZ_BOOTS));
 
 		LOGGER.info("Loaded quartz-armor (server-side with Pandorical)");
 	}
