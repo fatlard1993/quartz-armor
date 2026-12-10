@@ -3,6 +3,9 @@
     "A full set of armour crafted from smooth quartz blocks. Between iron and diamond, the easiest armour in the game to enchant, on durability low enough that it breaks fast."
   ],
   "versions": {
+    "2.2.9": [
+      "Quartz armor clicks dry and chalky in a Pandorical player's steps with richer ambience on, instead of sounding like diamond."
+    ],
     "2.2.8": [
       "Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
     ],
