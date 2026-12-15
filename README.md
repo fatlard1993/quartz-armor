@@ -1,6 +1,6 @@
 # Quartz Armor
 
-A Fabric mod that adds a full set of armor crafted from smooth quartz blocks. It's a cheap, early armor tier that sits between iron and diamond: easy to get from the Nether, the easiest armor in the game to enchant well, and fragile enough that it wears out fast.
+Armor of smooth quartz: cheap from the Nether, a step past iron, and the easiest set in the game to enchant well. It wears out fast; that is the price.
 
 ## Screenshots
 
@@ -16,7 +16,6 @@ A Fabric mod that adds a full set of armor crafted from smooth quartz blocks. It
 - Very low base durability: the price of a set this cheap
 - Repairable with smooth quartz blocks
 - Accepts armor trims, shown on the icon as well as when worn
-- Added to the vanilla Combat creative tab
 
 ### Armor Stats
 
@@ -34,14 +33,16 @@ A Fabric mod that adds a full set of armor crafted from smooth quartz blocks. It
 | Boots Durability | 195 | 130 | 429 |
 | Enchantability | 9 | 30 | 10 |
 
-## Pandorical
+## For server owners
+
+### Pandorical
 
 Quartz Armor goes on the server only, and **Pandorical is required there and on every player's client**: the armor pieces are new items, and a client without Pandorical has no entry for them.
 
-## Development
+### Development
 
 Installing is in [DEVELOPMENT.md](DEVELOPMENT.md).
 
-## License
+### License
 
 MIT, see [LICENSE](LICENSE).

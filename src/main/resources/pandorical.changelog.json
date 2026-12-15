@@ -1,7 +1,8 @@
 {
   "overview": [
-    "A full set of armour crafted from smooth quartz blocks. Between iron and diamond, the easiest armour in the game to enchant, on durability low enough that it breaks fast."
+    "Cheap armor out of the Nether: smooth quartz, a little better than iron, the easiest set in the game to enchant well, and gone fast. A set to enchant, not to keep."
   ],
+  "group": "Tools and gear",
   "versions": {
     "2.2.9": [
       "Quartz armor clicks dry and chalky in a Pandorical player's steps with richer ambience on, instead of sounding like diamond."
