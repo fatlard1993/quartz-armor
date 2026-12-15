@@ -8,7 +8,7 @@
       "Quartz armor clicks dry and chalky in a Pandorical player's steps with richer ambience on, instead of sounding like diamond."
     ],
     "2.2.8": [
-      "Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
+      "Runs on Minecraft 26.4."
     ],
     "2.2.7": [
       "The short description says where the armor sits between iron and diamond.",
@@ -17,20 +17,11 @@
     "2.2.6": [
       "The demo's guide is Armorer as a villager, where npcd is installed."
     ],
-    "2.2.5": [
-      "Builds against Fabric API 0.168.0 and Loader 0.20.1, the suite's pin."
-    ],
     "2.2.4": [
       "A mod menu icon: a white quartz chestplate with its helmet over the shoulder, on dark netherrack, the rock nether quartz is mined from."
     ],
-    "2.2.3": [
-      "Describes itself in one short line of what it adds."
-    ],
     "2.2.2": [
       "A demo to play in PvP Dimensions' onboarding."
-    ],
-    "2.2.1": [
-      "Drop changelog notes for changes nothing in the game shows."
     ],
     "2.2.0": [
       "Quartz armour sits between iron and diamond now, not above netherite: 16 armour points (was 24) and 1 toughness (was 3).",
