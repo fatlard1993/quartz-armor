@@ -1,5 +1,7 @@
 # Quartz Armor
 
+<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/quartz-armor"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Listed on ender index" height="20"></a>
+
 Armor of smooth quartz: cheap from the Nether, a step past iron, and the easiest set in the game to enchant well. It wears out fast; that is the price.
 
 ## Screenshots
