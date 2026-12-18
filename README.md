@@ -4,8 +4,6 @@
 
 Armor of smooth quartz: cheap from the Nether, a step past iron, and the easiest set in the game to enchant well. It wears out fast; that is the price.
 
-## Screenshots
-
 ![The full set worn on an armour stand](img.png)
 ![Helmet, chestplate, leggings and boots](img2.png)
 
@@ -19,7 +17,7 @@ Armor of smooth quartz: cheap from the Nether, a step past iron, and the easiest
 - Repairable with smooth quartz blocks
 - Accepts armor trims, shown on the icon as well as when worn
 
-### Armor Stats
+### Armor stats
 
 | Stat | Iron | Quartz | Diamond |
 |------|------|--------|---------|
@@ -39,7 +37,7 @@ Armor of smooth quartz: cheap from the Nether, a step past iron, and the easiest
 
 ### Pandorical
 
-Quartz Armor goes on the server only, and **Pandorical is required there and on every player's client**: the armor pieces are new items, and a client without Pandorical has no entry for them.
+Quartz Armor goes on the server only, with [Fabric API](https://modrinth.com/mod/fabric-api), and **[Pandorical](https://github.com/fatlard1993/pandorical) is required there and on every player's client**: the armor pieces are new items, and a client without Pandorical has no entry for them.
 
 ### Development
 
