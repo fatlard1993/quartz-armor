@@ -4,8 +4,7 @@
 
 Armor of smooth quartz: cheap from the Nether, a step past iron, and the easiest set in the game to enchant well. It wears out fast; that is the price.
 
-![The full set worn on an armour stand](img.png)
-![Helmet, chestplate, leggings and boots](img2.png)
+![The full set worn on an armour stand](screenshots/armor-stand.jpg)
 
 ## Features
 
@@ -16,6 +15,8 @@ Armor of smooth quartz: cheap from the Nether, a step past iron, and the easiest
 - Very low base durability: the price of a set this cheap
 - Repairable with smooth quartz blocks
 - Accepts armor trims, shown on the icon as well as when worn
+
+![Helmet, chestplate, leggings and boots](screenshots/pieces.png)
 
 ### Armor stats
 
